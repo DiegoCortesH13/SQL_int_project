@@ -1,35 +1,3 @@
-
---title: SALES COPY
-WITH sales_copy AS (
-	SELECT
-		*
-	FROM
-		sales s
-)
-SELECT
-	*
-FROM
-	sales_copy;
-
-
---title:CUSTOMER COUNT
-SELECT 
-	count(*)
-FROM 
-	customer c ;
-
-
---- CREATE VIEW
-	CREATE VIEW daily_revenue AS
-SELECT 	
-	orderdate,
-	SUm(quantity * netprice * exchangerate) AS total_revenue
-FROM sales
-GROUP BY orderdate;
-
-SELECT *
-FROM daily_revenue;
-
 CREATE VIEW cohort_analysis AS
 WITH customer_revenue AS (
 	
@@ -57,5 +25,3 @@ SELECT
 	EXTRACT(YEAR FROM MIN(orderdate) OVER (PARTITION BY cr.customerkey)) AS cohort_year
 FROM customer_revenue cr
 ;
-
-DROP VIEW cohort_analysis;

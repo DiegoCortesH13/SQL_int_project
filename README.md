@@ -24,8 +24,12 @@ Query:
  [1_customer_segmentation.sql](1_customer_segmentation.sql)
 
 **Visualization:**
-![Customer Segment Distribution](Images/1_revenue_distribution.png)
-![Customer Segment Distribution](/Images/1_revenue_efficiency_analysis.png)
+
+<img src="Images/1_revenue_distribution.png" alt="Customer Segment Distribution" style="width:80%; height:auto">
+
+
+<img src="Images/1_revenue_efficiency_analysis.png" alt="Customer Segment Distribution" style="width:80%; height:auto">
+
 
 **Key Findings:**
 - High-value segments represent 25% of the Customers an contribute to >65% of the total revenue ($135.43M)
@@ -69,7 +73,8 @@ Query [2_cohort_analysis.sql](/2_cohort_analysis.sql)
 
 **Visualization:**
 
-![Cohort Analysis](/Images/2_customer_revenue_by_purchase_year.png)
+<img src="Images\2_customer_revenue_by_purchase_year.png" alt="Customer Revenue by Purchase Year" style="width:80%; height:auto">
+
 
 **Key Findings:**
 - Revenue per customer shows an alarming decreasing trend over time
@@ -97,7 +102,8 @@ Query [3_customer_retention.sql](/3_retention_analysis.sql)
 
 **Visualization:**
 
-![Customer Retention vs Churn](/Images/3_retention_vs_churn.png)
+<img src="Images/3_retention_vs_churn.png" alt="Customer Retention vs Churn" style="width:80%; height:auto">
+
 
 **Key Findings:**
 - Cohort Churn stabilizes at around 90% after 2-3 years, indicating a possible long-term retention level.
@@ -115,8 +121,7 @@ Query [3_customer_retention.sql](/3_retention_analysis.sql)
 ### Technical SQL Skills:
 
 - **Window Functions:** Used PERCENTILE_CONT() for percentile-based segmentation and ranking functions to categorize customers by lifetime value
-- **CTEs and Subqueries:** Structured complex queries with Common Table Expressions to break down multi-step analysis into readable, maintainable code
-- **Date Manipulation:** Calculated customer tenure, cohort assignments, and time-based metrics using DATE functions and interval calculations
+- **CTEs, Subqueries & Views:** Structured complex queries with Common Table Expressions to break down multi-step analysis into readable, maintainable code. Also, create table views to make data manipulation much more efficient by only calling the View that I am going to be manipulating.
 - **Business Logic Implementation:** Translated business definitions (active vs churned customers, cohort groupings) into SQL logic.
 
 ### Analytical Thinking:
